@@ -1,0 +1,2 @@
+# funksiyalar
+masalalar yechimi
